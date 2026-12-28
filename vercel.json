@@ -3,5 +3,16 @@
   "framework": null,
   "buildCommand": "",
   "installCommand": "",
-  "outputDirectory": "portfolio-v3"
+  "outputDirectory": "portfolio-v3",
+  "headers": [
+    {
+      "source": "/CV_Hieu_Vu_Dang_Minh_2026_Updated.pdf",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ]
 }
